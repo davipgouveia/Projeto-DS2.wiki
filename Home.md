@@ -102,3 +102,4 @@ usecaseDiagram
     Pastor --&gt; UC02
     Pastor --&gt; UC03
     Voluntario --&gt; UC04
+</pre>
