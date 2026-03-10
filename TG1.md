@@ -85,3 +85,7 @@ O sistema atualiza o painel dos voluntários escalados (liberando a visão restr
 Conflito de Escala (Passo 5): Se o sistema detectar que um voluntário já está alocado ou relatou indisponibilidade prévia, um alerta é exibido. O Pastor remove o voluntário e seleciona um substituto da lista.
 
 Pós condições: O culto fica documentado digitalmente, a escala é travada para a data e as equipes de apoio ganham acesso ao roteiro necessário.
+
+## Diagrama de casos de uso:
+
+![Diagrama de casos de uso](https://github.com/davipgouveia/Projeto-DS2/issues/1#issue-4051340903)
