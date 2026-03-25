@@ -33,6 +33,8 @@ Cards de resumo no topo (Próximo culto, Voluntários pendentes de confirmação
 
 Atalhos rápidos para ações críticas, como "Novo Culto" (UC01) e "Cadastrar Membro" (UC02).
 
+<img width="1920" height="600" alt="Frame 1" src="https://github.com/user-attachments/assets/3ff2a2e6-7e9d-418a-b610-2fd4fc1a85c5" />
+
 ## Tela 2: Gerenciamento de Escalas e Liturgia (Referente ao UC01)
 
 Objetivo: Centralizar a criação da ordem do culto e a convocação das equipes em uma única interface.
@@ -45,7 +47,10 @@ Bloco central de texto rico (Text Area) para a digitação da Liturgia.
 
 Painel lateral ou inferior de seleção de voluntários, com filtros por departamento (Louvor, Mídia, Diaconato) e botões de "Adicionar à Escala".
 
+<img width="1920" height="600" alt="Frame 2" src="https://github.com/user-attachments/assets/6b3eb003-4847-4611-9d37-cfcc0be42adf" />
+
 ## Tela 3: Painel do Voluntário (Referente ao UC04)
+
 Objetivo: Entregar uma interface extremamente limpa e focada, garantindo a simplicidade de uso para os membros das equipes.
 
 Principais Elementos:
@@ -55,3 +60,7 @@ Ausência do menu administrativo completo (aplicando a restrição de segurança
 Exibição de uma lista ou calendário com os "Meus Próximos Cultos".
 
 Área de expansão que mostra a Liturgia do dia e botões para download de anexos (como letras de músicas ou cifras).
+
+<img width="1920" height="600" alt="Frame 3" src="https://github.com/user-attachments/assets/ec26bdd3-ec19-4196-aabf-27f1b47dbab1" />
+
+
