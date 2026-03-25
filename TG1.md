@@ -88,24 +88,4 @@ Conflito ou Erro de Disponibilidade (Passo 6): Se, no momento do salvamento, o s
 
 ## Diagrama de casos de uso:
 
-```mermaid
-flowchart LR
-    %% Atores
-    Pastor("👤 Pastor / Administrador")
-    Voluntario("👤 Voluntário")
-    
-    %% Escopo do Sistema
-    subgraph Plataforma["Plataforma Eclesiástica"]
-        direction TB
-        UC01(["UC01 - Gerenciar Escalas e Liturgia"])
-        UC02(["UC02 - Gerenciar Membros"])
-        UC03(["UC03 - Controlar Patrimônio e Biblioteca"])
-        UC04(["UC04 - Consultar Programação do Culto"])
-    end
-    
-    %% Conexões
-    Pastor --- UC01
-    Pastor --- UC02
-    Pastor --- UC03
-    Voluntario --- UC04
-```
+<img width="805" height="427" alt="image" src="https://github.com/user-attachments/assets/c0537d28-7a3d-450c-8765-aa96172f7512" />
