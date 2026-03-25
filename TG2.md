@@ -21,7 +21,7 @@ Tendo em vista as interações mapeadas nos Casos de Uso, elaboramos wireframes 
 
 🔗 [Clique aqui para acessar o protótipo interativo no Figma](https://www.figma.com/proto/B5f5qeMrnQQaNy5aMYLa0f/Sem-t%C3%ADtulo?node-id=0-1&t=NZECdSNzUcMVjqfd-1)
 
-🔗 [Clique aqui para acessar o protótipo interativo no próprio Site com mais detalhes] (https://www.ipserv.com.br/demo)
+🔗 [Clique aqui para acessar o protótipo interativo no próprio Site com mais detalhes](https://www.ipserv.com.br/demo)
 
 ## Tela 1: Dashboard Administrativo (Visão do Pastor/Admin)
 
