@@ -46,13 +46,17 @@ UC04 - Consultar Programação do Culto
 
 ### Descrever os casos de uso de forma resumida
 
-UC01 - Gerenciar Escalas e Liturgia: Permite ao Pastor definir a ordem do culto, inserir os estudos/músicas e escalar os voluntários necessários para cada departamento, centralizando o planejamento.
+UC01 - Gerenciar Escalas e Liturgia: 
+O Pastor acessa o sistema e solicita a criação de um culto. O sistema apresenta o formulário de liturgia e disponibilidade de equipes. O Pastor preenche os dados litúrgicos, seleciona os voluntários e salva. O sistema registra o planejamento e envia notificações aos voluntários escalados.
 
-UC02 - Gerenciar Membros: Permite o cadastro completo de membros, acesso a relatórios e dados sensíveis, restrito apenas a contas com privilégios administrativos.
+UC02 - Gerenciar Membros: 
+O Administrador solicita o cadastro ou edição de um membro. O sistema exibe o formulário de dados pessoais e permissões. O Administrador insere as informações e confirma. O sistema valida os dados, armazena no banco e atualiza a lista de membros.
 
-UC03 - Controlar Patrimônio e Biblioteca: Permite catalogar e gerenciar o estado e a localização de equipamentos (como mesas de som digital tipo Behringer X-Air, microfones, cabeamentos e instrumentos musicais), além de controlar o empréstimo e devolução de livros da biblioteca.
+UC03 - Controlar Patrimônio e Biblioteca: 
+O Administrador acessa o módulo de acervo e solicita a inclusão de um item (equipamento ou livro). O sistema disponibiliza os campos de catalogação. O Administrador preenche o estado e localização e salva. O sistema registra o item e atualiza o inventário visível na plataforma e cria Códigos QR de acordo com a quantidade para futura verificação.
 
-UC04 - Consultar Programação do Culto: Permite ao voluntário logar no sistema para verificar os dias em que está escalado e acessar apenas os materiais pertinentes à sua função (ex: ordem do culto e letras de música).
+UC04 - Consultar Programação do Culto: 
+O Voluntário acessa a plataforma e solicita a visualização da sua agenda. O sistema recupera os dados no banco e exibe as datas em que o voluntário está escalado, liberando o acesso exclusivo à ordem do culto e letras de músicas daqueles dias específicos.
 
 ### Descrever 1 caso de uso crítico/mais importante do sistema de forma completa
 
@@ -66,26 +70,38 @@ Pré-condições: O Pastor deve estar autenticado no sistema com credenciais de 
 
 ### Fluxo Principal:
 
-O Pastor acessa o módulo "Agenda" e inicia um novo registro.
+1. O Pastor acessa o módulo "Agenda" e clica em "Novo Culto".
 
-O Pastor define a data, o horário e o tema principal do culto.
+2. O sistema exibe a tela de planejamento com os campos de data, horário e tema.
 
-O Pastor adiciona a ordem litúrgica do dia (ex: sequência de louvores, momento de avisos, inserção do texto base do estudo/pregação).
+3. O Pastor preenche os dados principais, adiciona a ordem litúrgica do dia e acessa a aba "Escalas".
 
-O Pastor acessa a aba de "Escalas" e seleciona os voluntários disponíveis para as equipes de Louvor, Mídia e Diaconato.
+4. O sistema processa a data escolhida e lista apenas os voluntários de Louvor, Mídia e Diaconato disponíveis.
 
-O sistema verifica a disponibilidade e confirma se não há choque de horários para os voluntários escolhidos.
+5. O Pastor seleciona os voluntários desejados e clica em "Salvar e Publicar".
 
-O Pastor salva e publica o planejamento do culto.
+6. O sistema valida as informações, salva o planejamento no banco de dados, atualiza o painel dos voluntários escalados e dispara um aviso para eles.
 
-O sistema atualiza o painel dos voluntários escalados (liberando a visão restrita da liturgia) e envia um aviso para eles.
+### Fluxos de Exceção:
 
-### Fluxos Alternativos:
-
-Conflito de Escala (Passo 5): Se o sistema detectar que um voluntário já está alocado ou relatou indisponibilidade prévia, um alerta é exibido. O Pastor remove o voluntário e seleciona um substituto da lista.
-
-Pós condições: O culto fica documentado digitalmente, a escala é travada para a data e as equipes de apoio ganham acesso ao roteiro necessário.
+Conflito ou Erro de Disponibilidade (Passo 6): Se, no momento do salvamento, o sistema detectar que um voluntário selecionado acabou de ser alocado em outro evento ou relatou indisponibilidade de última hora, o sistema exibe uma mensagem de erro ("Voluntário indisponível") e interrompe o salvamento. O Pastor deve remover o voluntário do conflito, selecionar um substituto na lista e tentar salvar novamente.
 
 ## Diagrama de casos de uso:
 
-![Diagrama de casos de uso](https://private-user-images.githubusercontent.com/52936230/560906992-35f3d4b6-83ab-4981-a0f3-b781e6c5f07e.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3NzMxNDQ5NjUsIm5iZiI6MTc3MzE0NDY2NSwicGF0aCI6Ii81MjkzNjIzMC81NjA5MDY5OTItMzVmM2Q0YjYtODNhYi00OTgxLWEwZjMtYjc4MWU2YzVmMDdlLnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjAzMTAlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYwMzEwVDEyMTEwNVomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPWU5NGJkZjQwNjhlNzA0MGJjOGY4MTc0YTc4ZDY5YmRkZjdiMGVjOTIwMjIzNDY1ZGRjZWEwOWJiODJlNGRmZWYmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0In0.HjZ-PiS8VUHGkIWsXroc6NFcYYioI1zcVFGl2PlpES8)
+<pre>
+usecaseDiagram
+    actor &quot;Pastor / Administrador&quot; as Pastor
+    actor &quot;Voluntário&quot; as Voluntario
+    
+    package &quot;Plataforma Eclesiástica&quot; {
+        usecase &quot;UC01 - Gerenciar Escalas e Liturgia&quot; as UC01
+        usecase &quot;UC02 - Gerenciar Membros&quot; as UC02
+        usecase &quot;UC03 - Controlar Patrimônio e Biblioteca&quot; as UC03
+        usecase &quot;UC04 - Consultar Programação do Culto&quot; as UC04
+    }
+    
+    Pastor --&gt; UC01
+    Pastor --&gt; UC02
+    Pastor --&gt; UC03
+    Voluntario --&gt; UC04
+</pre>
