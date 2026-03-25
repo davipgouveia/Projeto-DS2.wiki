@@ -13,55 +13,15 @@ Para refinar o modelo e evitar redundâncias, aplicamos o padrão de análise "R
 
 ### Diagrama do Modelo de Domínio
 
-Snippet de código
-classDiagram
-    class Membro {
-        +String nome
-        +String email
-        +String telefone
-        +Date dataNascimento
-    }
-    
-    class Papel {
-        +String nivelAcesso
-        +String departamento
-    }
-    
-    class Culto {
-        +Date data
-        +Time horario
-        +String tema
-    }
-    
-    class Liturgia {
-        +String ordemDoCulto
-        +String observacoes
-    }
-    
-    class Escala {
-        +String funcao
-        +Boolean statusConfirmacao
-    }
-    
-    class Patrimonio {
-        +String identificador
-        +String estadoConservacao
-        +String localizacao
-    }
-
-    Membro "1" -- "1..*" Papel : assume
-    Culto "1" *-- "1" Liturgia : possui
-    Culto "1" *-- "*" Escala : contem
-    Escala "*" -- "1" Membro : aloca
-    Igreja "1" -- "*" Membro : congrega
-    Igreja "1" -- "*" Patrimonio : administra
-
+<img width="902" height="824" alt="image" src="https://github.com/user-attachments/assets/3f88a464-efd0-4c0d-92bb-6a521fa8a774" />
 
 ## 4. Prototipação (Wireframes de Baixa Fidelidade)
 
 Tendo em vista as interações mapeadas nos Casos de Uso, elaboramos wireframes de baixa fidelidade no Figma. O foco desta etapa é validar a navegabilidade, a disposição da informação e a hierarquia de acessos antes do desenvolvimento das interfaces finais.
 
-🔗 [Clique aqui para acessar o protótipo interativo no Figma](link...)
+🔗 [Clique aqui para acessar o protótipo interativo no Figma](https://www.figma.com/proto/B5f5qeMrnQQaNy5aMYLa0f/Sem-t%C3%ADtulo?node-id=0-1&t=NZECdSNzUcMVjqfd-1)
+
+🔗 [Clique aqui para acessar o protótipo interativo no próprio Site com mais detalhes] (https://www.ipserv.com.br/demo)
 
 ## Tela 1: Dashboard Administrativo (Visão do Pastor/Admin)
 
