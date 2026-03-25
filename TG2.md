@@ -23,7 +23,7 @@ Tendo em vista as interações mapeadas nos Casos de Uso, elaboramos wireframes 
 
 🔗 [Clique aqui para acessar o protótipo interativo no próprio Site com mais detalhes](https://www.ipserv.com.br/demo)
 
-## Tela 1: Dashboard Administrativo (Visão do Pastor/Admin)
+### Tela 1: Dashboard Administrativo (Visão do Pastor/Admin)
 
 Objetivo: Fornecer um panorama gerencial rápido assim que a liderança acessa o sistema.
 
@@ -35,7 +35,7 @@ Atalhos rápidos para ações críticas, como "Novo Culto" (UC01) e "Cadastrar M
 
 <img width="1920" height="600" alt="Frame 1" src="https://github.com/user-attachments/assets/3ff2a2e6-7e9d-418a-b610-2fd4fc1a85c5" />
 
-## Tela 2: Gerenciamento de Escalas e Liturgia (Referente ao UC01)
+### Tela 2: Gerenciamento de Escalas e Liturgia (Referente ao UC01)
 
 Objetivo: Centralizar a criação da ordem do culto e a convocação das equipes em uma única interface.
 
@@ -49,7 +49,7 @@ Painel lateral ou inferior de seleção de voluntários, com filtros por departa
 
 <img width="1920" height="600" alt="Frame 2" src="https://github.com/user-attachments/assets/6b3eb003-4847-4611-9d37-cfcc0be42adf" />
 
-## Tela 3: Painel do Voluntário (Referente ao UC04)
+### Tela 3: Painel do Voluntário (Referente ao UC04)
 
 Objetivo: Entregar uma interface extremamente limpa e focada, garantindo a simplicidade de uso para os membros das equipes.
 
