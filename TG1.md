@@ -88,20 +88,24 @@ Conflito ou Erro de Disponibilidade (Passo 6): Se, no momento do salvamento, o s
 
 ## Diagrama de casos de uso:
 
-<pre>
-usecaseDiagram
-    actor &quot;Pastor / Administrador&quot; as Pastor
-    actor &quot;Voluntário&quot; as Voluntario
+```mermaid
+flowchart LR
+    %% Atores
+    Pastor("👤 Pastor / Administrador")
+    Voluntario("👤 Voluntário")
     
-    package &quot;Plataforma Eclesiástica&quot; {
-        usecase &quot;UC01 - Gerenciar Escalas e Liturgia&quot; as UC01
-        usecase &quot;UC02 - Gerenciar Membros&quot; as UC02
-        usecase &quot;UC03 - Controlar Patrimônio e Biblioteca&quot; as UC03
-        usecase &quot;UC04 - Consultar Programação do Culto&quot; as UC04
-    }
+    %% Escopo do Sistema
+    subgraph Plataforma["Plataforma Eclesiástica"]
+        direction TB
+        UC01(["UC01 - Gerenciar Escalas e Liturgia"])
+        UC02(["UC02 - Gerenciar Membros"])
+        UC03(["UC03 - Controlar Patrimônio e Biblioteca"])
+        UC04(["UC04 - Consultar Programação do Culto"])
+    end
     
-    Pastor --&gt; UC01
-    Pastor --&gt; UC02
-    Pastor --&gt; UC03
-    Voluntario --&gt; UC04
-</pre>
+    %% Conexões
+    Pastor --- UC01
+    Pastor --- UC02
+    Pastor --- UC03
+    Voluntario --- UC04
+```
