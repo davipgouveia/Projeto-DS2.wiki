@@ -3,10 +3,10 @@
 ## 3. Modelo de Domínio
 
 ### Como a modelagem foi realizada
-Para a elaboração do Modelo de Domínio, utilizamos uma abordagem híbrida, combinando duas das três formas clássicas de modelagem:
+Para a elaboração do Modelo de Domínio, utilizei uma abordagem híbrida, combinando duas das três formas clássicas de modelagem:
 
 1. Baseada nos Casos de Uso (Extração de Substantivos): 
-Analisamos as descrições dos Casos de Uso definidos no TG1 (UC01 a UC04) e extraímos os principais conceitos de negócio. Termos como Culto, Liturgia, Escala, Patrimônio e Membro foram rapidamente identificados como classes conceituais, pois representam os dados vitais que o sistema precisa manipular e armazenar.
+Analisei as descrições dos Casos de Uso definidos no TG1 (UC01 a UC04) e extraí os principais conceitos de negócio. Termos como Culto, Liturgia, Escala, Patrimônio e Membro foram rapidamente identificados como classes conceituais, pois representam os dados vitais que o sistema precisa manipular e armazenar.
 
 2. Uso de Padrões de Análise (Analysis Patterns): 
 Para refinar o modelo e evitar redundâncias, aplicamos o padrão de análise "Role" (Papel) na modelagem dos usuários. Em vez de criar classes separadas e engessadas para "Pastor", "Administrador" e "Voluntário", criamos uma classe central Membro que assume diferentes Papeis dentro do sistema. Isso garante a flexibilidade necessária para a hierarquia de acesso (RBAC) exigida no projeto. Também utilizamos o padrão "Item-Descriptor" na parte de acervo, separando a classe Patrimonio (o item físico único, como um microfone específico) da sua descrição genérica.
@@ -17,7 +17,7 @@ Para refinar o modelo e evitar redundâncias, aplicamos o padrão de análise "R
 
 ## 4. Prototipação (Wireframes de Baixa Fidelidade)
 
-Tendo em vista as interações mapeadas nos Casos de Uso, elaboramos wireframes de baixa fidelidade no Figma. O foco desta etapa é validar a navegabilidade, a disposição da informação e a hierarquia de acessos antes do desenvolvimento das interfaces finais.
+Tendo em vista as interações mapeadas nos Casos de Uso, elaborei wireframes de baixa fidelidade no Figma. O foco desta etapa é validar a navegabilidade, a disposição da informação e a hierarquia de acessos antes do desenvolvimento das interfaces finais.
 
 🔗 [Clique aqui para acessar o protótipo interativo no Figma](https://www.figma.com/proto/B5f5qeMrnQQaNy5aMYLa0f/Sem-t%C3%ADtulo?node-id=0-1&t=NZECdSNzUcMVjqfd-1)
 
